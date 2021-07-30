@@ -64,8 +64,8 @@ ansible_ssh_port='22'
 {{}}表引用变量  server外部传参数，ansible -e server
 
 ### lineinfile模块：针对文件的操作的模块
-`lineinfile: path=/etc/cron.allow line="holo_usr"  ` 
-#在=/etc/cron.allow中查找holo_user这个字符串，存在则不执行任何操作，不存在则在文本末尾插入
+`lineinfile: path=/etc/cron.allow line="holo_usr"  ` <br>
+表示在=/etc/cron.allow中查找holo_user这个字符串，存在则不执行任何操作，不存在则在文本末尾插入
 
 ### with_items
 介绍：with_items可以用于迭代一个列表或字典，通过{{ item }}获取每次迭代的值。
