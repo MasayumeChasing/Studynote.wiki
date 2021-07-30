@@ -1,4 +1,3 @@
-
 ### register、debug变量
 ```
 ---
