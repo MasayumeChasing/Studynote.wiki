@@ -18,10 +18,10 @@ debug表示输出info.stdout的具体内容<br>
 您可以设置控制become进入play或task级别的指令。您可以通过设置连接变量来覆盖这些变量，而连接变量通常在一台主机之间会有所不同。这些变量和指令是独立的。比如，可以单独设置become_user，而不设置become。
 
 
-become        是否进行提权操作。如果需要，设置为yes    是
-become_user    root    设置为具有所需特权的用户-您想要成为的用户，而不是您登录时使用的用户    否
+become        是否进行提权操作。如果需要，设置为yes    是<br>
+become_user    root    设置为具有所需特权的用户-您想要成为的用户，而不是您登录时使用的用户    否<br>
 become_method    sudo    权限工具，如sudo，su，pfexec，doas，pbrun，dzdo，ksu，runas，machinectl    否
-become_flags        play或task级别上，允许为任务或角色使用特定的标志。一种常见的用法是，当shell设置为no login时，将用户更改为nobody。此指令是在Ansible 2.2中添加。
+become_flags        play或task级别上，允许为任务或角色使用特定的标志。一种常见的用法是，当shell设置为no login时，将用户更改为nobody。此指令是在Ansible 2.2中添加。<br>
 
 ###cp模块
 backup参数 : 当远程主机的目标路径中已经存在同名文件，并且与ansible主机中的文件内容不同时，是否对远程主机的文件进行备份，可选值有yes和no，当设置为yes时，会先备份远程主机中的文件，然后再将ansible主机中的文件拷贝到远程主机。
