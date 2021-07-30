@@ -9,8 +9,8 @@
 指令语法
 
 ### 008---数据绑定
-单向绑定：v-bind ，vue实例数据的改变能影响页面上数据的改变，反之不能 v-bind：value  简写  ：value
-双向绑定：v-model，vue实例数据和页面上的数据会随着对方改变而改变，v-model只能用在表单类（输入类元素）元素中,ru input select
+**单向绑定**：v-bind ，vue实例数据的改变能影响页面上数据的改变，反之不能 v-bind：value  简写  ：value
+**双向绑定**：v-model，vue实例数据和页面上的数据会随着对方改变而改变，v-model只能用在表单类（输入类元素）元素中,ru input select
 v-model：value  简写 v-model
 
 
@@ -19,7 +19,7 @@ v-model：value  简写 v-model
 
 ### 0010--理解mvvm
 data中所有的属性，最后都出现在了vm身上，
-vm上所有的属性和，及Vue原型中所有的属性，在vue模板中都能够直接使用
+vm上所有的属性，及Vue原型中所有的属性，在vue模板中都能够直接使用
 
 ### 011--数据代理
 Object.defineProperty()的作用就是直接在一个对象上定义一个新属性，或者修改一个已经存在的属性
