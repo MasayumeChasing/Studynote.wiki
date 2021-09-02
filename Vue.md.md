@@ -1,4 +1,6 @@
 ### 012 Vue中的数据代理
+通过vm对象（自己定义的）来代理data对重中属性的操作（读、写）<br>
+vm里的data属性存在vm._data里，当读取data中name属性时，vue会通过getter方法从vm._data中读取该值，当修改name时，vue会调用setter方法修改vm.data中的值
 
 
 
